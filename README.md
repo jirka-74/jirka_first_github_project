@@ -1,2 +1,4 @@
 # jirka_first_github_project
-test project
+# Hello guys
+# This is my first GitHub Project
+# and this is my readme file
